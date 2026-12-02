@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="ElectroLab — לומדים אלקטרוניקה ולוגיקה מהיסודות, עם שיעורים ומעבדות אינטראקטיביות.">
+<title>ElectroLab — המעבדה שלך לחשמל ולוגיקה</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="ElectroLab דף הבית"><span class="brand-mark">E</span><span>Electro<span class="accent">Lab</span><small>לומדים. בונים. מבינים.</small></span></a>
+  <nav><button class="nav-btn active" data-view="home">ראשי</button><button class="nav-btn" data-view="course">מסלול הלימוד</button><button class="nav-btn" data-view="logic">מעבדת לוגיקה</button><button class="nav-btn" data-view="circuit">מעבדת חשמל</button></nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="פתיחת תפריט">☰</button>
+</header>
+<main>
+<section id="home" class="view active">
+  <div class="hero">
+    <div class="hero-copy"><span class="eyebrow"><i></i> סביבת לימוד אינטראקטיבית</span><h1>הופכים סקרנות<br>ליכולת <span class="gradient-text">הנדסית.</span></h1>
+    <p>לומדים חשמל, אלקטרוניקה ולוגיקה דיגיטלית מהבסיס — צעד אחר צעד, עם הסברים, תרגול ומעבדות שאפשר להתנסות בהן.</p>
+    <div class="hero-actions"><button class="primary-btn" data-go="course">מתחילים ללמוד <span>←</span></button><button class="secondary-btn" data-go="logic">למעבדת הלוגיקה</button></div>
+    <div class="hero-stats"><div><b>12</b><span>שבועות יסוד</span></div><div><b>24</b><span>יחידות לימוד</span></div><div><b>2</b><span>מעבדות פעילות</span></div></div></div>
+    <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="chip"><span class="chip-label">ELECTROLAB</span><div class="chip-core">⚡</div><span class="chip-sub">LEARN · BUILD · EXPLORE</span></div><span class="float-tag tag-a">V = I × R</span><span class="float-tag tag-b">0 1 0 1</span><span class="float-tag tag-c">AND · OR · NOT</span></div>
+  </div>
+  <div class="section-heading"><div><span class="eyebrow">התחנות שלך</span><h2>מה נלמד היום?</h2></div><span class="muted">בחר תחום והתחל להתנסות</span></div>
+  <div class="feature-grid">
+    <button class="feature-card" data-go="course"><span class="feature-icon purple">⌘</span><h3>מסלול לימוד מסודר</h3><p>מהמטען החשמלי והמתח ועד רכיבים אלקטרוניים ומערכות ספרתיות.</p><span class="card-link">למסלול הלימוד ←</span></button>
+    <button class="feature-card" data-go="logic"><span class="feature-icon cyan">▦</span><h3>מעבדת לוגיקה</h3><p>בונים ביטויים משערים, משנים כניסות ורואים טבלת אמת מתעדכנת.</p><span class="card-link">לפתיחת המעבדה ←</span></button>
+    <button class="feature-card" data-go="circuit"><span class="feature-icon orange">ϟ</span><h3>מעבדת חשמל</h3><p>מחשבים זרם, מתח והתנגדות ומתנסים בחוק אוהם ובמעגלים פשוטים.</p><span class="card-link">לפתיחת המעבדה ←</span></button>
+  </div>
+  <div class="continue-card"><div><span class="eyebrow">ההתקדמות שלך</span><h3>כל מסע מתחיל בצעד אחד.</h3><p>התקדמותך נשמרת במכשיר הזה באופן אוטומטי.</p></div><div class="progress-wrap"><div class="progress-number" id="progressNumber">0%</div><div class="progress-track"><span id="progressBar"></span></div><small id="progressText">עדיין לא הושלמו שיעורים</small></div></div>
+</section>
+<section id="course" class="view">
+ <div class="page-intro"><span class="eyebrow">תוכנית הלימוד</span><h1>בונים בסיס חזק.</h1><p>מסלול יסודות בן 12 שבועות. אפשר ללמוד לפי הסדר או לבחור נושא שמעניין אותך.</p></div>
+ <div class="course-layout"><aside class="course-sidebar"><h3>מסלול 12 השבועות</h3><div id="weekList"></div></aside><div class="lesson-area"><div class="lesson-toolbar"><span id="weekEyebrow" class="eyebrow">שבוע 1</span><h2 id="weekTitle">היכרות עם עולם החשמל</h2><p id="weekDesc"></p></div><div id="lessonList" class="lesson-list"></div><article id="lessonDetail" class="lesson-detail"><div class="empty-state"><span>✦</span><h3>בחרו שיעור כדי להתחיל</h3><p>כל שיעור כולל הסבר, דוגמה ותרגול קצר.</p></div></article></div></div>
+</section>
+<section id="logic" class="view">
+ <div class="page-intro"><span class="eyebrow">מעבדה אינטראקטיבית 01</span><h1>חושבים בלוגיקה.</h1><p>שנו את ערכי הכניסה, בחרו שער לוגי ובדקו איך הפלט וטבלת האמת משתנים.</p></div>
+ <div class="lab-grid"><div class="panel logic-panel"><div class="panel-head"><div><span class="eyebrow">בונה שערים</span><h2>מעבדת שערים</h2></div><span class="live-pill"><i></i> חי</span></div>
+ <div class="gate-selector"><label for="gateSelect">סוג השער</label><select id="gateSelect"><option value="AND">AND — וגם</option><option value="OR">OR — או</option><option value="NOT">NOT — לא</option><option value="XOR">XOR — או בלעדי</option><option value="NAND">NAND — וגם הפוך</option><option value="NOR">NOR — או הפוך</option></select></div>
+ <div class="logic-canvas"><div class="input-stack"><div class="input-node"><span>כניסה A</span><button class="toggle" id="inputA" aria-pressed="false">0</button></div><div class="input-node" id="inputBWrap"><span>כניסה B</span><button class="toggle" id="inputB" aria-pressed="false">0</button></div></div><div class="wire"><span></span></div><div class="gate-symbol" id="gateSymbol">AND</div><div class="wire"><span></span></div><div class="output-node"><small>פלט Y</small><strong id="outputValue">0</strong></div></div>
+ <p class="logic-explain" id="logicExplain">שער AND מוציא 1 רק כאשר שתי הכניסות הן 1.</p><div class="truth-head"><h3>טבלת אמת</h3><span>כל הצירופים האפשריים</span></div><div class="table-scroll"><table class="truth-table"><thead><tr><th>A</th><th id="headB">B</th><th>Y</th></tr></thead><tbody id="truthBody"></tbody></table></div></div>
+ <div class="panel guide-panel"><span class="eyebrow">ארגז כלים</span><h2>איך קוראים טבלת אמת?</h2><p>טבלת אמת מציגה את הפלט של שער לוגי עבור כל שילוב אפשרי של ערכי הכניסה.</p><div class="mini-example"><div><span>כניסה</span><b>0 או 1</b></div><div><span>פעולה</span><b>שער לוגי</b></div><div><span>תוצאה</span><b>פלט 0 או 1</b></div></div><div class="tip-box"><b>טיפ ללמידה</b><p>נסו לנחש את הפלט לפני שאתם משנים את הכניסות. אחר כך בדקו אם צדקתם והסבירו לעצמכם למה.</p></div><button class="secondary-btn full" id="resetLogic">איפוס המעבדה</button></div></div>
+</section>
+<section id="circuit" class="view">
+ <div class="page-intro"><span class="eyebrow">מעבדה אינטראקטיבית 02</span><h1>מבינים מעגלים.</h1><p>מתנסים בקשר בין מתח, זרם והתנגדות באמצעות חוק אוהם.</p></div>
+ <div class="lab-grid"><div class="panel circuit-panel"><div class="panel-head"><div><span class="eyebrow">סימולטור חוק אוהם</span><h2>מעגל DC פשוט</h2></div><span class="live-pill"><i></i> חישוב חי</span></div>
+ <div class="circuit-visual"><svg viewBox="0 0 520 210" role="img" aria-label="תרשים סכמטי של מקור מתח ונגד במעגל סגור"><path d="M90 55 H205 M315 55 H430 V160 H90 V55" fill="none" stroke="#72829a" stroke-width="4" stroke-linejoin="round"/><path d="M205 55 l10 -12 l12 24 l12 -24 l12 24 l12 -24 l12 24 l12 -12" fill="none" stroke="#a78bfa" stroke-width="4" stroke-linejoin="round"/><path d="M90 90 V125 M76 90 H104 M81 125 H99" stroke="#34d3eb" stroke-width="4" stroke-linecap="round"/><text x="260" y="28" fill="#c4b5fd" font-size="14" text-anchor="middle">R — נגד</text><text x="45" y="112" fill="#67e8f9" font-size="13" text-anchor="middle">V</text><text x="260" y="190" fill="#8fa0b8" font-size="13" text-anchor="middle">מעגל טורי פשוט (מודל לימודי)</text><path d="M130 160 l12 -7 v14 z M390 160 l-12 -7 v14 z" fill="#34d3eb"/></svg></div>
+ <div class="control-grid"><div class="control-card"><label for="voltageRange">מתח המקור <b id="voltageVal">9 V</b></label><input id="voltageRange" type="range" min="1" max="24" value="9"><div class="range-ends"><span>1 V</span><span>24 V</span></div></div><div class="control-card"><label for="resistanceRange">התנגדות <b id="resistanceVal">100 Ω</b></label><input id="resistanceRange" type="range" min="10" max="1000" step="10" value="100"><div class="range-ends"><span>10 Ω</span><span>1,000 Ω</span></div></div></div>
+ <div class="results-grid"><div class="result-box"><span>זרם (I)</span><strong id="currentResult">90</strong><small>mA</small></div><div class="result-box"><span>הספק (P)</span><strong id="powerResult">0.81</strong><small>W</small></div><div class="result-box"><span>מתח (V)</span><strong id="voltageResult">9</strong><small>V</small></div></div><div class="formula-strip"><span>חוק אוהם</span><strong>V = I × R</strong><span id="formulaSub">I = 9 ÷ 100 = 0.09 A</span></div></div>
+ <div class="panel guide-panel"><span class="eyebrow">העיקרון</span><h2>חוק אוהם</h2><p>חוק אוהם מתאר את הקשר בין שלושה גדלים חשמליים: מתח, זרם והתנגדות.</p><div class="formula-large">V = I × R</div><ul class="symbol-list"><li><b>V</b><span>מתח, נמדד בוולט (V)</span></li><li><b>I</b><span>זרם, נמדד באמפר (A)</span></li><li><b>R</b><span>התנגדות, נמדדת באוהם (Ω)</span></li></ul><div class="tip-box"><b>שימו לב</b><p>במתח קבוע, הגדלת ההתנגדות מקטינה את הזרם. נסו להזיז את המחוונים ולראות זאת.</p></div></div></div>
+ <p class="safety-note">הסימולטור הוא מודל לימודי בלבד. הוא אינו הוראות לבניית מעגל אמיתי; התנסות בחומרה תיעשה רק עם ציוד מתאים ובהשגחת מבוגר.</p>
+</section>
+</main>
+<footer><div class="brand small-brand"><span class="brand-mark">E</span><span>Electro<span class="accent">Lab</span></span></div><span>נבנה מתוך סקרנות לעולם ההנדסה.</span><span>© 2026 ElectroLab</span></footer>
+<script src="app.js"></script>
+</body></html>
