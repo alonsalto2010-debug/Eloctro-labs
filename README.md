@@ -16,3 +16,4 @@
 במאגר: Settings → Pages → Build and deployment → Deploy from a branch → בחרו `main` ואת `/(root)` ואז Save.
 
 הסימולטורים הם מודלים לימודיים בלבד ואינם הוראות לבניית מעגלים אמיתיים.
+GitHub Pages deployment
