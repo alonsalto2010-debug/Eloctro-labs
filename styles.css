@@ -83,3 +83,38 @@ input[type=range]{accent-color:var(--purple)}
   .hero-stats{gap:18px}
   .feature-grid{grid-template-columns:1fr}
 }
+
+
+/* Weekly practice and three-week assessment */
+.review-area{margin-top:26px}
+.review-panel{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:22px}
+.review-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.review-heading h2{margin:5px 0;font-size:24px}
+.review-heading p,.review-meta{color:var(--muted);font-size:13px;margin:0}
+.review-count{white-space:nowrap;background:#8b5cf620;color:var(--purple);padding:7px 11px;border-radius:20px;font-size:12px;font-weight:700}
+.review-meta{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);margin-bottom:14px}
+.review-questions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.review-question{background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:15px;min-width:0}
+.review-q-title{display:flex;justify-content:space-between;gap:8px;color:var(--green);font-size:12px;font-weight:700}
+.review-q-title small{color:var(--muted);font-weight:400}
+.review-question h3{font-size:14px;line-height:1.6;margin:10px 0 12px}
+.review-options{display:grid;gap:7px}
+.review-option{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:9px 11px;text-align:right;font-size:13px}
+.review-option.selected{border-color:var(--purple);background:#8b5cf620}
+.review-option.correct{border-color:var(--green);background:#b8f34a18}
+.review-option.wrong{border-color:var(--coral);background:#ff5d5d18}
+.review-option:disabled{cursor:default;opacity:1}
+.review-feedback{font-size:12px;line-height:1.6;margin:10px 0 0}
+.review-feedback.good{color:var(--green)}
+.review-feedback.needs-work{color:var(--orange)}
+.review-submit{margin-top:16px}
+.review-submit:disabled{opacity:.45;cursor:not-allowed}
+.review-result{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:#25243a;border:1px solid #8b5cf655;border-radius:11px;padding:15px;margin-top:16px}
+.review-result div{display:grid;gap:2px}
+.review-result div span{font-size:12px;color:var(--muted)}
+.review-result strong{font-size:25px;color:var(--green)}
+.review-result p{font-size:13px;color:var(--muted);flex:1}
+.review-actions{display:flex;gap:8px;flex-wrap:wrap}
+.review-history{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:12px;margin-top:15px;color:var(--muted);font-size:12px}
+.focus-note{color:var(--orange);font-size:13px;margin-bottom:12px}
+@media(max-width:700px){.review-panel{padding:15px}.review-heading{display:block}.review-count{display:inline-block;margin-top:10px}.review-questions{grid-template-columns:1fr}.review-meta{display:block}.review-meta span{display:block;margin:4px 0}.review-result{display:block}.review-result p{margin:8px 0}.review-actions{margin-top:10px}}
