@@ -178,3 +178,35 @@ input[type=range]{accent-color:var(--purple)}
 .book-dots button.active{background:var(--green);transform:scale(1.3)}
 @media(max-width:760px){.book-layout{grid-template-columns:1fr;min-height:0}.book-index{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}.book-index>b{grid-column:1/-1}.book-page{min-height:570px}.book-page-body{font-size:14px}}
 @media(max-width:480px){.book-topline{align-items:flex-start;gap:8px}.book-index{grid-template-columns:1fr 1fr;padding:10px}.book-index button{font-size:11px;padding:7px 5px}.charge-grid{gap:5px}.charge-card{padding:10px 3px}.lesson-compare{grid-template-columns:1fr}.battery-visual{gap:15px}.book-navigation{gap:6px}.book-navigation .secondary-btn,.book-navigation .primary-btn{padding:10px 12px;font-size:12px}}
+
+/* Immersive first-lesson reading mode */
+body.lesson-reading{overflow:hidden}
+#lessonDetail.lesson-immersive-active{position:fixed;inset:0;z-index:1000;margin:0;padding:0!important;border:0!important;border-radius:0!important;background:var(--bg)!important;overflow:auto;line-height:1.7}
+.immersive-lesson{direction:rtl;min-height:100vh;display:grid;grid-template-columns:245px minmax(0,1fr);background:var(--bg)}
+.immersive-sidebar{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);border-left:1px solid var(--line);padding:22px 16px;display:flex;flex-direction:column;gap:9px}
+.exit-lesson{border:1px solid var(--line);background:transparent;color:var(--muted);padding:10px;border-radius:9px;text-align:right;cursor:pointer}
+.immersive-brand{font-size:20px;font-weight:800;margin:12px 0 20px}.immersive-brand span{color:var(--green)}
+.sidebar-title{font-size:13px;margin-bottom:5px}
+.sidebar-progress{padding:12px;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+.sidebar-progress-label{display:flex;justify-content:space-between;font-size:12px}.sidebar-progress-label b{color:var(--green)}
+.sidebar-progress-track,.immersive-progress{height:7px;background:var(--panel2);border-radius:20px;overflow:hidden;margin:9px 0}
+.sidebar-progress-track span,.immersive-progress span{display:block;height:100%;background:var(--green);border-radius:20px;transition:width .2s}
+.sidebar-progress small{font-size:10px;color:var(--muted)}
+.book-index-item{display:flex;align-items:center;gap:9px;text-align:right;border:0;border-radius:8px;padding:9px;background:transparent;color:var(--muted);font-size:12px;cursor:pointer}
+.book-index-item span{display:grid;place-items:center;flex:0 0 25px;height:25px;border-radius:7px;background:var(--panel2);color:var(--text);font-weight:700}
+.book-index-item.active{background:#9b68ff20;color:var(--text)}.book-index-item.active span{background:var(--purple);color:#fff}
+.immersive-main{min-width:0;padding:clamp(18px,4vw,52px);display:flex;flex-direction:column;align-items:center}
+.immersive-header{width:min(100%,1000px);display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:14px}
+.immersive-header h1{font-size:clamp(20px,3vw,30px);margin:5px 0}
+.immersive-progress{width:min(100%,1000px);margin:0 0 18px}
+.immersive-main .book-page{width:min(100%,1000px);min-height:calc(100vh - 175px);padding:clamp(22px,4vw,48px);border-radius:16px}
+.immersive-main .book-page-body{font-size:16px;line-height:2.05}
+.lesson-question{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:17px;margin:22px 0}
+.lesson-question-head{display:flex;justify-content:space-between;color:var(--green);font-size:12px;font-weight:700}
+.lesson-question-head small{color:var(--muted);font-weight:400}
+.lesson-question h3{font-size:15px;margin:10px 0}
+.lesson-question-options{display:flex;flex-wrap:wrap;gap:8px}
+.lesson-question-options .quiz-option{flex:1 1 180px;text-align:center}
+.lesson-question-feedback{font-size:13px;color:var(--green);margin:10px 0 0;min-height:1em}
+.book-page-indicator{font-size:12px;color:var(--muted)}
+@media(max-width:760px){.immersive-lesson{grid-template-columns:1fr}.immersive-sidebar{position:relative;height:auto;max-height:none;border-left:0;border-bottom:1px solid var(--line);padding:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.immersive-brand,.sidebar-title{display:none}.exit-lesson,.sidebar-progress{grid-column:1/-1}.book-index-item{font-size:11px}.immersive-main{padding:12px}.immersive-main .book-page{min-height:calc(100vh - 300px)}.immersive-header{align-items:flex-start}.immersive-header h1{font-size:19px}.book-navigation{margin-top:25px}}
